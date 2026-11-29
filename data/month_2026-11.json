@@ -2,7 +2,7 @@
   "month": "2026-11",
   "period": [
     "2026-11-01",
-    "2026-11-27"
+    "2026-11-28"
   ],
   "partial": true,
   "sources": {
@@ -11,8 +11,8 @@
     "yandex_direct": "нет доступа",
     "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
     "usd_rub": {
-      "rate": 82.1265,
-      "date": "2026-11-27",
+      "rate": 82.2732,
+      "date": "2026-11-28",
       "source": "CBR"
     }
   },
@@ -26,8 +26,8 @@
           "impressions": 1025,
           "clicks": 129,
           "ctr_pct": 12.585365853658537,
-          "cost_rub": 29796.32,
-          "cpc_rub": 230.98,
+          "cost_rub": 29849.54,
+          "cpc_rub": 231.39,
           "cost_usd": 362.81,
           "cpc_usd": 2.81,
           "sessions": 97,
@@ -50,10 +50,10 @@
         "impressions": 1025,
         "clicks": 129,
         "cost_usd": 362.81,
-        "cost_rub": 29796.32,
+        "cost_rub": 29849.54,
         "ctr_pct": 12.585365853658537,
         "cpc_usd": 2.81,
-        "cpc_rub": 230.98,
+        "cpc_rub": 231.39,
         "sessions": 104,
         "users": 95,
         "bounce_rate": 0.33653846153846156,
@@ -87,11 +87,11 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 152,
-      "users": 78,
-      "bounce_rate": 0.39473684210526316,
-      "pages_per_session": 2.5328947368421053,
-      "avg_session_duration": 371.4414296315789,
+      "sessions": 155,
+      "users": 81,
+      "bounce_rate": 0.3935483870967742,
+      "pages_per_session": 2.503225806451613,
+      "avg_session_duration": 364.4944884903225,
       "form_submits": 0
     },
     {
@@ -225,6 +225,16 @@
       "form_submits": 0
     },
     {
+      "source": "chatgpt.com",
+      "medium": "ai-assistant",
+      "sessions": 3,
+      "users": 2,
+      "bounce_rate": 0.0,
+      "pages_per_session": 3.6666666666666665,
+      "avg_session_duration": 103.88188166666667,
+      "form_submits": 0
+    },
+    {
       "source": "awwwards.com",
       "medium": "referral",
       "sessions": 2,
@@ -232,16 +242,6 @@
       "bounce_rate": 0.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 113.7065665,
-      "form_submits": 0
-    },
-    {
-      "source": "chatgpt.com",
-      "medium": "ai-assistant",
-      "sessions": 2,
-      "users": 1,
-      "bounce_rate": 0.0,
-      "pages_per_session": 3.5,
-      "avg_session_duration": 98.954519,
       "form_submits": 0
     },
     {
@@ -272,6 +272,16 @@
       "bounce_rate": 0.5,
       "pages_per_session": 1.0,
       "avg_session_duration": 60.1224445,
+      "form_submits": 0
+    },
+    {
+      "source": "google",
+      "medium": "",
+      "sessions": 1,
+      "users": 1,
+      "bounce_rate": 1.0,
+      "pages_per_session": 1.0,
+      "avg_session_duration": 0.0,
       "form_submits": 0
     },
     {
