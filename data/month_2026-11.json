@@ -2,7 +2,7 @@
   "month": "2026-11",
   "period": [
     "2026-11-01",
-    "2026-11-28"
+    "2026-11-29"
   ],
   "partial": true,
   "sources": {
@@ -91,7 +91,7 @@
       "users": 81,
       "bounce_rate": 0.3935483870967742,
       "pages_per_session": 2.503225806451613,
-      "avg_session_duration": 364.4944884903225,
+      "avg_session_duration": 364.49448849032257,
       "form_submits": 0
     },
     {
@@ -127,11 +127,11 @@
     {
       "source": "google",
       "medium": "(not set)",
-      "sessions": 16,
+      "sessions": 17,
       "users": 11,
-      "bounce_rate": 0.1875,
+      "bounce_rate": 0.23529411764705882,
       "pages_per_session": 1.0,
-      "avg_session_duration": 49.539171125,
+      "avg_session_duration": 46.62510223529412,
       "form_submits": 0
     },
     {
@@ -276,16 +276,6 @@
     },
     {
       "source": "google",
-      "medium": "",
-      "sessions": 1,
-      "users": 1,
-      "bounce_rate": 1.0,
-      "pages_per_session": 1.0,
-      "avg_session_duration": 0.0,
-      "form_submits": 0
-    },
-    {
-      "source": "google",
       "medium": "digital",
       "sessions": 1,
       "users": 1,
@@ -312,6 +302,16 @@
       "bounce_rate": 1.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 4.608891,
+      "form_submits": 0
+    },
+    {
+      "source": "google",
+      "medium": "pm",
+      "sessions": 1,
+      "users": 1,
+      "bounce_rate": 1.0,
+      "pages_per_session": 1.0,
+      "avg_session_duration": 0.0,
       "form_submits": 0
     },
     {

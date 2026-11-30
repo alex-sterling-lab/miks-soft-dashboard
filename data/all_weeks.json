@@ -4635,6 +4635,158 @@
           "form_submits": 0
         }
       ]
+    },
+    {
+      "week": [
+        "2026-11-23",
+        "2026-11-29"
+      ],
+      "sources": {
+        "google_ads": "CID 2821990435",
+        "ga4": "properties/353999593",
+        "yandex_direct": "нет доступа",
+        "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
+        "usd_rub": {
+          "rate": 82.2732,
+          "date": "2026-11-28",
+          "source": "CBR"
+        }
+      },
+      "platforms": [
+        {
+          "name": "Google Ads",
+          "campaigns": [],
+          "total": {
+            "campaign": "Итого",
+            "type": "TOTAL",
+            "impressions": 0,
+            "clicks": 0,
+            "cost_usd": 0,
+            "cost_rub": 0,
+            "ctr_pct": null,
+            "cpc_usd": null,
+            "cpc_rub": null,
+            "sessions": 0,
+            "users": 0,
+            "bounce_rate": null,
+            "pages_per_session": null,
+            "avg_session_duration": null,
+            "form_submits": 0,
+            "cost_per_form_usd": null,
+            "crm_leads_total": 0,
+            "cost_per_crm_lead_usd": null,
+            "crm_leads_converted": 0,
+            "cost_per_converted_lead_usd": null
+          }
+        },
+        {
+          "name": "Яндекс Директ",
+          "campaigns": [],
+          "total": {
+            "campaign": "Итого",
+            "type": "TOTAL",
+            "note": "GA4 не видит трафика с yandex/cpc за неделю; вероятно кампании остановлены или не помечены utm.",
+            "sessions": null,
+            "users": null,
+            "bounce_rate": null,
+            "pages_per_session": null,
+            "avg_session_duration": null,
+            "form_submits": 0
+          }
+        }
+      ],
+      "ga4_by_source": [
+        {
+          "source": "(direct)",
+          "medium": "(none)",
+          "sessions": 23,
+          "users": 19,
+          "bounce_rate": 0.6521739130434783,
+          "pages_per_session": 1.0434782608695652,
+          "avg_session_duration": 42.93455360869565,
+          "form_submits": 0
+        },
+        {
+          "source": "google",
+          "medium": "organic",
+          "sessions": 12,
+          "users": 5,
+          "bounce_rate": 0.0,
+          "pages_per_session": 4.25,
+          "avg_session_duration": 335.10150500000003,
+          "form_submits": 0
+        },
+        {
+          "source": "google",
+          "medium": "turnkey",
+          "sessions": 6,
+          "users": 6,
+          "bounce_rate": 1.0,
+          "pages_per_session": 1.0,
+          "avg_session_duration": 0.0,
+          "form_submits": 0
+        },
+        {
+          "source": "ads.google.com",
+          "medium": "referral",
+          "sessions": 2,
+          "users": 1,
+          "bounce_rate": 0.0,
+          "pages_per_session": 4.0,
+          "avg_session_duration": 93.461583,
+          "form_submits": 0
+        },
+        {
+          "source": "awwwards.com",
+          "medium": "referral",
+          "sessions": 1,
+          "users": 1,
+          "bounce_rate": 0.0,
+          "pages_per_session": 1.0,
+          "avg_session_duration": 114.33691,
+          "form_submits": 0
+        },
+        {
+          "source": "chatgpt.com",
+          "medium": "ai-assistant",
+          "sessions": 1,
+          "users": 1,
+          "bounce_rate": 0.0,
+          "pages_per_session": 4.0,
+          "avg_session_duration": 113.736607,
+          "form_submits": 0
+        },
+        {
+          "source": "google",
+          "medium": "(not set)",
+          "sessions": 1,
+          "users": 1,
+          "bounce_rate": 1.0,
+          "pages_per_session": 1.0,
+          "avg_session_duration": 0.0,
+          "form_submits": 0
+        },
+        {
+          "source": "google",
+          "medium": "pm",
+          "sessions": 1,
+          "users": 1,
+          "bounce_rate": 1.0,
+          "pages_per_session": 1.0,
+          "avg_session_duration": 0.0,
+          "form_submits": 0
+        },
+        {
+          "source": "imedia24.atlassian.net",
+          "medium": "referral",
+          "sessions": 1,
+          "users": 1,
+          "bounce_rate": 0.0,
+          "pages_per_session": 3.0,
+          "avg_session_duration": 25.509075,
+          "form_submits": 0
+        }
+      ]
     }
   ],
   "months": [
@@ -6263,7 +6415,7 @@
       "month": "2026-11",
       "period": [
         "2026-11-01",
-        "2026-11-28"
+        "2026-11-29"
       ],
       "partial": true,
       "sources": {
@@ -6352,7 +6504,7 @@
           "users": 81,
           "bounce_rate": 0.3935483870967742,
           "pages_per_session": 2.503225806451613,
-          "avg_session_duration": 364.4944884903225,
+          "avg_session_duration": 364.49448849032257,
           "form_submits": 0
         },
         {
@@ -6388,11 +6540,11 @@
         {
           "source": "google",
           "medium": "(not set)",
-          "sessions": 16,
+          "sessions": 17,
           "users": 11,
-          "bounce_rate": 0.1875,
+          "bounce_rate": 0.23529411764705882,
           "pages_per_session": 1.0,
-          "avg_session_duration": 49.539171125,
+          "avg_session_duration": 46.62510223529412,
           "form_submits": 0
         },
         {
@@ -6537,16 +6689,6 @@
         },
         {
           "source": "google",
-          "medium": "",
-          "sessions": 1,
-          "users": 1,
-          "bounce_rate": 1.0,
-          "pages_per_session": 1.0,
-          "avg_session_duration": 0.0,
-          "form_submits": 0
-        },
-        {
-          "source": "google",
           "medium": "digital",
           "sessions": 1,
           "users": 1,
@@ -6577,6 +6719,16 @@
         },
         {
           "source": "google",
+          "medium": "pm",
+          "sessions": 1,
+          "users": 1,
+          "bounce_rate": 1.0,
+          "pages_per_session": 1.0,
+          "avg_session_duration": 0.0,
+          "form_submits": 0
+        },
+        {
+          "source": "google",
           "medium": "support",
           "sessions": 1,
           "users": 1,
@@ -6598,5 +6750,5 @@
       ]
     }
   ],
-  "generated_at": "2026-11-29T10:33:22.007362"
+  "generated_at": "2026-11-30T10:33:24.047490"
 }
