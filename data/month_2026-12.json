@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": [
     "2026-12-01",
-    "2026-12-02"
+    "2026-12-03"
   ],
   "partial": true,
   "sources": {
@@ -11,8 +11,8 @@
     "yandex_direct": "нет доступа",
     "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
     "usd_rub": {
-      "rate": 83.0415,
-      "date": "2026-12-02",
+      "rate": 83.0426,
+      "date": "2026-12-03",
       "source": "CBR"
     }
   },
@@ -63,11 +63,11 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 6,
+      "sessions": 7,
       "users": 4,
-      "bounce_rate": 0.16666666666666666,
-      "pages_per_session": 4.0,
-      "avg_session_duration": 429.7305986666667,
+      "bounce_rate": 0.2857142857142857,
+      "pages_per_session": 3.5714285714285716,
+      "avg_session_duration": 368.3405131428571,
       "form_submits": 0
     },
     {
@@ -98,6 +98,16 @@
       "bounce_rate": 0.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 59.358173,
+      "form_submits": 0
+    },
+    {
+      "source": "upwork.com",
+      "medium": "referral",
+      "sessions": 1,
+      "users": 1,
+      "bounce_rate": 0.0,
+      "pages_per_session": 1.0,
+      "avg_session_duration": 59.663941,
       "form_submits": 0
     }
   ]
