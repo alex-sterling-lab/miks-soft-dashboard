@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": [
     "2026-12-01",
-    "2026-12-03"
+    "2026-12-04"
   ],
   "partial": true,
   "sources": {
@@ -11,8 +11,8 @@
     "yandex_direct": "нет доступа",
     "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
     "usd_rub": {
-      "rate": 83.0426,
-      "date": "2026-12-03",
+      "rate": 82.838,
+      "date": "2026-12-04",
       "source": "CBR"
     }
   },
@@ -63,11 +63,21 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 7,
-      "users": 4,
-      "bounce_rate": 0.2857142857142857,
-      "pages_per_session": 3.5714285714285716,
-      "avg_session_duration": 368.3405131428571,
+      "sessions": 9,
+      "users": 5,
+      "bounce_rate": 0.3333333333333333,
+      "pages_per_session": 4.444444444444445,
+      "avg_session_duration": 397.5245302222222,
+      "form_submits": 0
+    },
+    {
+      "source": "ads.google.com",
+      "medium": "referral",
+      "sessions": 3,
+      "users": 1,
+      "bounce_rate": 0.0,
+      "pages_per_session": 6.666666666666667,
+      "avg_session_duration": 519.3295633333333,
       "form_submits": 0
     },
     {
@@ -78,16 +88,6 @@
       "bounce_rate": 1.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 0.0,
-      "form_submits": 0
-    },
-    {
-      "source": "ads.google.com",
-      "medium": "referral",
-      "sessions": 1,
-      "users": 1,
-      "bounce_rate": 0.0,
-      "pages_per_session": 3.0,
-      "avg_session_duration": 118.237358,
       "form_submits": 0
     },
     {
