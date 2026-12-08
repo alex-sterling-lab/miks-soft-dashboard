@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": [
     "2026-12-01",
-    "2026-12-06"
+    "2026-12-07"
   ],
   "partial": true,
   "sources": {
@@ -63,21 +63,21 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 9,
-      "users": 5,
-      "bounce_rate": 0.3333333333333333,
-      "pages_per_session": 4.444444444444445,
-      "avg_session_duration": 397.5245302222222,
+      "sessions": 12,
+      "users": 6,
+      "bounce_rate": 0.5,
+      "pages_per_session": 3.5,
+      "avg_session_duration": 298.2615236666666,
       "form_submits": 0
     },
     {
       "source": "ads.google.com",
       "medium": "referral",
-      "sessions": 3,
+      "sessions": 4,
       "users": 1,
       "bounce_rate": 0.0,
-      "pages_per_session": 6.666666666666667,
-      "avg_session_duration": 519.3295633333333,
+      "pages_per_session": 6.25,
+      "avg_session_duration": 467.65167675,
       "form_submits": 0
     },
     {
@@ -98,6 +98,26 @@
       "bounce_rate": 0.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 59.358173,
+      "form_submits": 0
+    },
+    {
+      "source": "graphicmama.com",
+      "medium": "referral",
+      "sessions": 1,
+      "users": 1,
+      "bounce_rate": 1.0,
+      "pages_per_session": 1.0,
+      "avg_session_duration": 8.776266,
+      "form_submits": 0
+    },
+    {
+      "source": "imedia24.atlassian.net",
+      "medium": "referral",
+      "sessions": 1,
+      "users": 1,
+      "bounce_rate": 0.0,
+      "pages_per_session": 3.0,
+      "avg_session_duration": 47.657238,
       "form_submits": 0
     },
     {
