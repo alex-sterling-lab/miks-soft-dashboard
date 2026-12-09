@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": [
     "2026-12-01",
-    "2026-12-07"
+    "2026-12-08"
   ],
   "partial": true,
   "sources": {
@@ -11,8 +11,8 @@
     "yandex_direct": "нет доступа",
     "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
     "usd_rub": {
-      "rate": 83.3782,
-      "date": "2026-12-05",
+      "rate": 83.2502,
+      "date": "2026-12-08",
       "source": "CBR"
     }
   },
@@ -63,21 +63,21 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 12,
-      "users": 6,
-      "bounce_rate": 0.5,
-      "pages_per_session": 3.5,
-      "avg_session_duration": 298.2615236666666,
+      "sessions": 13,
+      "users": 7,
+      "bounce_rate": 0.46153846153846156,
+      "pages_per_session": 3.3076923076923075,
+      "avg_session_duration": 303.1809116923077,
       "form_submits": 0
     },
     {
       "source": "ads.google.com",
       "medium": "referral",
-      "sessions": 4,
+      "sessions": 5,
       "users": 1,
       "bounce_rate": 0.0,
-      "pages_per_session": 6.25,
-      "avg_session_duration": 467.65167675,
+      "pages_per_session": 7.0,
+      "avg_session_duration": 668.2517780000001,
       "form_submits": 0
     },
     {
@@ -91,6 +91,16 @@
       "form_submits": 0
     },
     {
+      "source": "imedia24.atlassian.net",
+      "medium": "referral",
+      "sessions": 2,
+      "users": 1,
+      "bounce_rate": 0.0,
+      "pages_per_session": 4.0,
+      "avg_session_duration": 55.525225,
+      "form_submits": 0
+    },
+    {
       "source": "awwwards.com",
       "medium": "referral",
       "sessions": 1,
@@ -101,6 +111,16 @@
       "form_submits": 0
     },
     {
+      "source": "chatgpt.com",
+      "medium": "ai-assistant",
+      "sessions": 1,
+      "users": 1,
+      "bounce_rate": 0.0,
+      "pages_per_session": 1.0,
+      "avg_session_duration": 99.98084,
+      "form_submits": 0
+    },
+    {
       "source": "graphicmama.com",
       "medium": "referral",
       "sessions": 1,
@@ -108,16 +128,6 @@
       "bounce_rate": 1.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 8.776266,
-      "form_submits": 0
-    },
-    {
-      "source": "imedia24.atlassian.net",
-      "medium": "referral",
-      "sessions": 1,
-      "users": 1,
-      "bounce_rate": 0.0,
-      "pages_per_session": 3.0,
-      "avg_session_duration": 47.657238,
       "form_submits": 0
     },
     {

@@ -1,7 +1,7 @@
 {
  "property": "properties/353999593",
  "start": "2026-07-01",
- "end": "2026-12-07",
+ "end": "2026-12-08",
  "segments": {
   "all": {
    "2026-07-01": {
@@ -1493,6 +1493,15 @@
     "avg_duration": 61.74483883333334,
     "pages_per_session": 1.8333333333333333,
     "bounce_rate": 0.6666666666666666,
+    "key_events": 0,
+    "events": {}
+   },
+   "2026-12-08": {
+    "sessions": 4,
+    "users": 4,
+    "avg_duration": 499.05995075,
+    "pages_per_session": 4.25,
+    "bounce_rate": 0.0,
     "key_events": 0,
     "events": {}
    }
