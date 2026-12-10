@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": [
     "2026-12-01",
-    "2026-12-08"
+    "2026-12-09"
   ],
   "partial": true,
   "sources": {
@@ -11,8 +11,8 @@
     "yandex_direct": "нет доступа",
     "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
     "usd_rub": {
-      "rate": 83.2502,
-      "date": "2026-12-08",
+      "rate": 83.7995,
+      "date": "2026-12-09",
       "source": "CBR"
     }
   },
@@ -63,21 +63,31 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 13,
-      "users": 7,
-      "bounce_rate": 0.46153846153846156,
-      "pages_per_session": 3.3076923076923075,
-      "avg_session_duration": 303.1809116923077,
+      "sessions": 18,
+      "users": 9,
+      "bounce_rate": 0.3333333333333333,
+      "pages_per_session": 3.3333333333333335,
+      "avg_session_duration": 395.50822377777774,
       "form_submits": 0
     },
     {
       "source": "ads.google.com",
       "medium": "referral",
-      "sessions": 5,
+      "sessions": 8,
       "users": 1,
       "bounce_rate": 0.0,
-      "pages_per_session": 7.0,
-      "avg_session_duration": 668.2517780000001,
+      "pages_per_session": 5.875,
+      "avg_session_duration": 660.1963115,
+      "form_submits": 0
+    },
+    {
+      "source": "imedia24.atlassian.net",
+      "medium": "referral",
+      "sessions": 3,
+      "users": 1,
+      "bounce_rate": 0.0,
+      "pages_per_session": 3.6666666666666665,
+      "avg_session_duration": 39.117252666666666,
       "form_submits": 0
     },
     {
@@ -88,16 +98,6 @@
       "bounce_rate": 1.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 0.0,
-      "form_submits": 0
-    },
-    {
-      "source": "imedia24.atlassian.net",
-      "medium": "referral",
-      "sessions": 2,
-      "users": 1,
-      "bounce_rate": 0.0,
-      "pages_per_session": 4.0,
-      "avg_session_duration": 55.525225,
       "form_submits": 0
     },
     {
@@ -118,6 +118,26 @@
       "bounce_rate": 0.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 99.98084,
+      "form_submits": 0
+    },
+    {
+      "source": "google",
+      "medium": "",
+      "sessions": 1,
+      "users": 1,
+      "bounce_rate": 0.0,
+      "pages_per_session": 1.0,
+      "avg_session_duration": 935.881881,
+      "form_submits": 0
+    },
+    {
+      "source": "google",
+      "medium": "organic",
+      "sessions": 1,
+      "users": 1,
+      "bounce_rate": 0.0,
+      "pages_per_session": 5.0,
+      "avg_session_duration": 300.264185,
       "form_submits": 0
     },
     {
