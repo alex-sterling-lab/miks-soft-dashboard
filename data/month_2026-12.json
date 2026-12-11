@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": [
     "2026-12-01",
-    "2026-12-09"
+    "2026-12-10"
   ],
   "partial": true,
   "sources": {
@@ -11,8 +11,8 @@
     "yandex_direct": "нет доступа",
     "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
     "usd_rub": {
-      "rate": 83.7995,
-      "date": "2026-12-09",
+      "rate": 82.7961,
+      "date": "2026-12-10",
       "source": "CBR"
     }
   },
@@ -63,31 +63,41 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 18,
-      "users": 9,
-      "bounce_rate": 0.3333333333333333,
-      "pages_per_session": 3.3333333333333335,
-      "avg_session_duration": 395.50822377777774,
+      "sessions": 24,
+      "users": 10,
+      "bounce_rate": 0.25,
+      "pages_per_session": 4.5,
+      "avg_session_duration": 471.01991375000006,
       "form_submits": 0
     },
     {
       "source": "ads.google.com",
       "medium": "referral",
-      "sessions": 8,
+      "sessions": 13,
       "users": 1,
-      "bounce_rate": 0.0,
-      "pages_per_session": 5.875,
-      "avg_session_duration": 660.1963115,
+      "bounce_rate": 0.07692307692307693,
+      "pages_per_session": 7.153846153846154,
+      "avg_session_duration": 668.0287788461538,
       "form_submits": 0
     },
     {
       "source": "imedia24.atlassian.net",
       "medium": "referral",
-      "sessions": 3,
+      "sessions": 5,
       "users": 1,
       "bounce_rate": 0.0,
-      "pages_per_session": 3.6666666666666665,
-      "avg_session_duration": 39.117252666666666,
+      "pages_per_session": 4.4,
+      "avg_session_duration": 85.9881086,
+      "form_submits": 0
+    },
+    {
+      "source": "24.imediasolutions.ru",
+      "medium": "referral",
+      "sessions": 3,
+      "users": 1,
+      "bounce_rate": 0.6666666666666666,
+      "pages_per_session": 1.6666666666666667,
+      "avg_session_duration": 333.1976143333333,
       "form_submits": 0
     },
     {
@@ -98,6 +108,16 @@
       "bounce_rate": 1.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 0.0,
+      "form_submits": 0
+    },
+    {
+      "source": "web-host.gen.in:2083",
+      "medium": "referral",
+      "sessions": 2,
+      "users": 1,
+      "bounce_rate": 1.0,
+      "pages_per_session": 1.0,
+      "avg_session_duration": 0.857402,
       "form_submits": 0
     },
     {
@@ -122,7 +142,7 @@
     },
     {
       "source": "google",
-      "medium": "",
+      "medium": "(not set)",
       "sessions": 1,
       "users": 1,
       "bounce_rate": 0.0,
