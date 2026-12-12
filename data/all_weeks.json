@@ -6885,7 +6885,7 @@
       "month": "2026-12",
       "period": [
         "2026-12-01",
-        "2026-12-10"
+        "2026-12-11"
       ],
       "partial": true,
       "sources": {
@@ -6894,8 +6894,8 @@
         "yandex_direct": "нет доступа",
         "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
         "usd_rub": {
-          "rate": 82.7961,
-          "date": "2026-12-10",
+          "rate": 82.7717,
+          "date": "2026-12-11",
           "source": "CBR"
         }
       },
@@ -6946,21 +6946,21 @@
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 24,
-          "users": 10,
-          "bounce_rate": 0.25,
-          "pages_per_session": 4.5,
-          "avg_session_duration": 471.01991375000006,
+          "sessions": 28,
+          "users": 12,
+          "bounce_rate": 0.21428571428571427,
+          "pages_per_session": 4.285714285714286,
+          "avg_session_duration": 426.00194125,
           "form_submits": 0
         },
         {
           "source": "ads.google.com",
           "medium": "referral",
-          "sessions": 13,
+          "sessions": 17,
           "users": 1,
-          "bounce_rate": 0.07692307692307693,
-          "pages_per_session": 7.153846153846154,
-          "avg_session_duration": 668.0287788461538,
+          "bounce_rate": 0.11764705882352941,
+          "pages_per_session": 6.764705882352941,
+          "avg_session_duration": 805.4152607647059,
           "form_submits": 0
         },
         {
@@ -6976,11 +6976,11 @@
         {
           "source": "24.imediasolutions.ru",
           "medium": "referral",
-          "sessions": 3,
+          "sessions": 4,
           "users": 1,
-          "bounce_rate": 0.6666666666666666,
-          "pages_per_session": 1.6666666666666667,
-          "avg_session_duration": 333.1976143333333,
+          "bounce_rate": 0.25,
+          "pages_per_session": 1.5,
+          "avg_session_duration": 256.54528275,
           "form_submits": 0
         },
         {
@@ -7066,5 +7066,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-11T10:31:38.732081"
+  "generated_at": "2026-12-12T10:34:13.524954"
 }
