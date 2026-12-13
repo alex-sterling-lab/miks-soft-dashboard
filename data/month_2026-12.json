@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": [
     "2026-12-01",
-    "2026-12-11"
+    "2026-12-12"
   ],
   "partial": true,
   "sources": {
@@ -11,8 +11,8 @@
     "yandex_direct": "нет доступа",
     "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
     "usd_rub": {
-      "rate": 82.7717,
-      "date": "2026-12-11",
+      "rate": 82.7937,
+      "date": "2026-12-12",
       "source": "CBR"
     }
   },
@@ -49,12 +49,12 @@
       "total": {
         "campaign": "Итого",
         "type": "TOTAL",
-        "note": "GA4 не видит трафика с yandex/cpc за неделю; вероятно кампании остановлены или не помечены utm.",
-        "sessions": null,
-        "users": null,
-        "bounce_rate": null,
-        "pages_per_session": null,
-        "avg_session_duration": null,
+        "note": null,
+        "sessions": 1,
+        "users": 1,
+        "bounce_rate": 1.0,
+        "pages_per_session": 1.0,
+        "avg_session_duration": 0.0,
         "form_submits": 0
       }
     }
@@ -63,11 +63,11 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 28,
-      "users": 12,
-      "bounce_rate": 0.21428571428571427,
-      "pages_per_session": 4.285714285714286,
-      "avg_session_duration": 426.00194125,
+      "sessions": 29,
+      "users": 13,
+      "bounce_rate": 0.20689655172413793,
+      "pages_per_session": 4.172413793103448,
+      "avg_session_duration": 411.749557137931,
       "form_submits": 0
     },
     {
@@ -178,6 +178,16 @@
       "bounce_rate": 0.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 59.663941,
+      "form_submits": 0
+    },
+    {
+      "source": "yandex",
+      "medium": "cpc",
+      "sessions": 1,
+      "users": 1,
+      "bounce_rate": 1.0,
+      "pages_per_session": 1.0,
+      "avg_session_duration": 0.0,
       "form_submits": 0
     }
   ]
