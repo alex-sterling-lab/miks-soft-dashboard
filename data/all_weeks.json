@@ -4909,6 +4909,168 @@
           "form_submits": 0
         }
       ]
+    },
+    {
+      "week": [
+        "2026-12-07",
+        "2026-12-13"
+      ],
+      "sources": {
+        "google_ads": "CID 2821990435",
+        "ga4": "properties/353999593",
+        "yandex_direct": "нет доступа",
+        "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
+        "usd_rub": {
+          "rate": 82.7937,
+          "date": "2026-12-12",
+          "source": "CBR"
+        }
+      },
+      "platforms": [
+        {
+          "name": "Google Ads",
+          "campaigns": [],
+          "total": {
+            "campaign": "Итого",
+            "type": "TOTAL",
+            "impressions": 0,
+            "clicks": 0,
+            "cost_usd": 0,
+            "cost_rub": 0,
+            "ctr_pct": null,
+            "cpc_usd": null,
+            "cpc_rub": null,
+            "sessions": 0,
+            "users": 0,
+            "bounce_rate": null,
+            "pages_per_session": null,
+            "avg_session_duration": null,
+            "form_submits": 0,
+            "cost_per_form_usd": null,
+            "crm_leads_total": 0,
+            "cost_per_crm_lead_usd": null,
+            "crm_leads_converted": 0,
+            "cost_per_converted_lead_usd": null
+          }
+        },
+        {
+          "name": "Яндекс Директ",
+          "campaigns": [],
+          "total": {
+            "campaign": "Итого",
+            "type": "TOTAL",
+            "note": null,
+            "sessions": 1,
+            "users": 1,
+            "bounce_rate": 1.0,
+            "pages_per_session": 1.0,
+            "avg_session_duration": 0.0,
+            "form_submits": 0
+          }
+        }
+      ],
+      "ga4_by_source": [
+        {
+          "source": "(direct)",
+          "medium": "(none)",
+          "sessions": 20,
+          "users": 10,
+          "bounce_rate": 0.15,
+          "pages_per_session": 4.05,
+          "avg_session_duration": 418.15081925000004,
+          "form_submits": 0
+        },
+        {
+          "source": "ads.google.com",
+          "medium": "referral",
+          "sessions": 14,
+          "users": 1,
+          "bounce_rate": 0.14285714285714285,
+          "pages_per_session": 6.785714285714286,
+          "avg_session_duration": 866.7193387857143,
+          "form_submits": 0
+        },
+        {
+          "source": "imedia24.atlassian.net",
+          "medium": "referral",
+          "sessions": 5,
+          "users": 1,
+          "bounce_rate": 0.0,
+          "pages_per_session": 4.4,
+          "avg_session_duration": 85.9881086,
+          "form_submits": 0
+        },
+        {
+          "source": "24.imediasolutions.ru",
+          "medium": "referral",
+          "sessions": 4,
+          "users": 1,
+          "bounce_rate": 0.25,
+          "pages_per_session": 1.5,
+          "avg_session_duration": 256.54528275,
+          "form_submits": 0
+        },
+        {
+          "source": "web-host.gen.in:2083",
+          "medium": "referral",
+          "sessions": 2,
+          "users": 1,
+          "bounce_rate": 1.0,
+          "pages_per_session": 1.0,
+          "avg_session_duration": 0.857402,
+          "form_submits": 0
+        },
+        {
+          "source": "chatgpt.com",
+          "medium": "ai-assistant",
+          "sessions": 1,
+          "users": 1,
+          "bounce_rate": 0.0,
+          "pages_per_session": 1.0,
+          "avg_session_duration": 99.98084,
+          "form_submits": 0
+        },
+        {
+          "source": "google",
+          "medium": "(not set)",
+          "sessions": 1,
+          "users": 1,
+          "bounce_rate": 0.0,
+          "pages_per_session": 1.0,
+          "avg_session_duration": 935.881881,
+          "form_submits": 0
+        },
+        {
+          "source": "google",
+          "medium": "organic",
+          "sessions": 1,
+          "users": 1,
+          "bounce_rate": 0.0,
+          "pages_per_session": 5.0,
+          "avg_session_duration": 300.264185,
+          "form_submits": 0
+        },
+        {
+          "source": "graphicmama.com",
+          "medium": "referral",
+          "sessions": 1,
+          "users": 1,
+          "bounce_rate": 1.0,
+          "pages_per_session": 1.0,
+          "avg_session_duration": 8.776266,
+          "form_submits": 0
+        },
+        {
+          "source": "yandex",
+          "medium": "cpc",
+          "sessions": 1,
+          "users": 1,
+          "bounce_rate": 1.0,
+          "pages_per_session": 1.0,
+          "avg_session_duration": 0.0,
+          "form_submits": 0
+        }
+      ]
     }
   ],
   "months": [
@@ -6885,7 +7047,7 @@
       "month": "2026-12",
       "period": [
         "2026-12-01",
-        "2026-12-12"
+        "2026-12-13"
       ],
       "partial": true,
       "sources": {
@@ -7076,5 +7238,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-13T10:34:56.462316"
+  "generated_at": "2026-12-14T10:32:55.589587"
 }
