@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": [
     "2026-12-01",
-    "2026-12-13"
+    "2026-12-14"
   ],
   "partial": true,
   "sources": {
@@ -63,21 +63,31 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 29,
-      "users": 13,
-      "bounce_rate": 0.20689655172413793,
-      "pages_per_session": 4.172413793103448,
-      "avg_session_duration": 411.749557137931,
+      "sessions": 43,
+      "users": 20,
+      "bounce_rate": 0.20930232558139536,
+      "pages_per_session": 5.558139534883721,
+      "avg_session_duration": 555.8178040930233,
       "form_submits": 0
     },
     {
       "source": "ads.google.com",
       "medium": "referral",
-      "sessions": 17,
+      "sessions": 22,
       "users": 1,
-      "bounce_rate": 0.11764705882352941,
-      "pages_per_session": 6.764705882352941,
-      "avg_session_duration": 805.4152607647059,
+      "bounce_rate": 0.09090909090909091,
+      "pages_per_session": 6.954545454545454,
+      "avg_session_duration": 1106.0829478636363,
+      "form_submits": 0
+    },
+    {
+      "source": "24.imediasolutions.ru",
+      "medium": "referral",
+      "sessions": 8,
+      "users": 1,
+      "bounce_rate": 0.5,
+      "pages_per_session": 1.125,
+      "avg_session_duration": 142.56715912500002,
       "form_submits": 0
     },
     {
@@ -91,13 +101,23 @@
       "form_submits": 0
     },
     {
-      "source": "24.imediasolutions.ru",
-      "medium": "referral",
+      "source": "google",
+      "medium": "organic",
       "sessions": 4,
-      "users": 1,
+      "users": 3,
       "bounce_rate": 0.25,
+      "pages_per_session": 12.75,
+      "avg_session_duration": 563.10312075,
+      "form_submits": 0
+    },
+    {
+      "source": "chatgpt.com",
+      "medium": "ai-assistant",
+      "sessions": 2,
+      "users": 1,
+      "bounce_rate": 0.0,
       "pages_per_session": 1.5,
-      "avg_session_duration": 256.54528275,
+      "avg_session_duration": 57.7619465,
       "form_submits": 0
     },
     {
@@ -121,6 +141,16 @@
       "form_submits": 0
     },
     {
+      "source": "(not set)",
+      "medium": "(not set)",
+      "sessions": 1,
+      "users": 1,
+      "bounce_rate": 1.0,
+      "pages_per_session": 0.0,
+      "avg_session_duration": 0.0,
+      "form_submits": 0
+    },
+    {
       "source": "awwwards.com",
       "medium": "referral",
       "sessions": 1,
@@ -131,16 +161,6 @@
       "form_submits": 0
     },
     {
-      "source": "chatgpt.com",
-      "medium": "ai-assistant",
-      "sessions": 1,
-      "users": 1,
-      "bounce_rate": 0.0,
-      "pages_per_session": 1.0,
-      "avg_session_duration": 99.98084,
-      "form_submits": 0
-    },
-    {
       "source": "google",
       "medium": "(not set)",
       "sessions": 1,
@@ -148,16 +168,6 @@
       "bounce_rate": 0.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 935.881881,
-      "form_submits": 0
-    },
-    {
-      "source": "google",
-      "medium": "organic",
-      "sessions": 1,
-      "users": 1,
-      "bounce_rate": 0.0,
-      "pages_per_session": 5.0,
-      "avg_session_duration": 300.264185,
       "form_submits": 0
     },
     {
