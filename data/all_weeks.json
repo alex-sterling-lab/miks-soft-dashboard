@@ -7047,7 +7047,7 @@
       "month": "2026-12",
       "period": [
         "2026-12-01",
-        "2026-12-18"
+        "2026-12-19"
       ],
       "partial": true,
       "sources": {
@@ -7056,8 +7056,8 @@
         "yandex_direct": "нет доступа",
         "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
         "usd_rub": {
-          "rate": 83.2852,
-          "date": "2026-12-18",
+          "rate": 83.4458,
+          "date": "2026-12-19",
           "source": "CBR"
         }
       },
@@ -7108,11 +7108,11 @@
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 71,
-          "users": 31,
-          "bounce_rate": 0.22535211267605634,
-          "pages_per_session": 4.563380281690141,
-          "avg_session_duration": 437.24701839436625,
+          "sessions": 72,
+          "users": 32,
+          "bounce_rate": 0.2361111111111111,
+          "pages_per_session": 4.513888888888889,
+          "avg_session_duration": 431.6397048888889,
           "form_submits": 0
         },
         {
@@ -7162,7 +7162,7 @@
           "users": 1,
           "bounce_rate": 0.0,
           "pages_per_session": 2.0,
-          "avg_session_duration": 49.47379166666667,
+          "avg_session_duration": 77.81642633333333,
           "form_submits": 0
         },
         {
@@ -7196,6 +7196,16 @@
           "form_submits": 0
         },
         {
+          "source": "(not set)",
+          "medium": "(not set)",
+          "sessions": 1,
+          "users": 1,
+          "bounce_rate": 1.0,
+          "pages_per_session": 0.0,
+          "avg_session_duration": 0.0,
+          "form_submits": 0
+        },
+        {
           "source": "awwwards.com",
           "medium": "referral",
           "sessions": 1,
@@ -7203,16 +7213,6 @@
           "bounce_rate": 0.0,
           "pages_per_session": 1.0,
           "avg_session_duration": 59.358173,
-          "form_submits": 0
-        },
-        {
-          "source": "chatgpt.com",
-          "medium": "(none)",
-          "sessions": 1,
-          "users": 1,
-          "bounce_rate": 0.0,
-          "pages_per_session": 0.0,
-          "avg_session_duration": 85.027904,
           "form_submits": 0
         },
         {
@@ -7268,5 +7268,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-19T10:33:28.746252"
+  "generated_at": "2026-12-20T10:32:08.228360"
 }
