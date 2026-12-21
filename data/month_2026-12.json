@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": [
     "2026-12-01",
-    "2026-12-19"
+    "2026-12-20"
   ],
   "partial": true,
   "sources": {
@@ -63,11 +63,11 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 72,
-      "users": 32,
-      "bounce_rate": 0.2361111111111111,
-      "pages_per_session": 4.513888888888889,
-      "avg_session_duration": 431.6397048888889,
+      "sessions": 74,
+      "users": 34,
+      "bounce_rate": 0.24324324324324326,
+      "pages_per_session": 4.418918918918919,
+      "avg_session_duration": 420.0505512567567,
       "form_submits": 0
     },
     {
@@ -148,16 +148,6 @@
       "bounce_rate": 1.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 0.857402,
-      "form_submits": 0
-    },
-    {
-      "source": "(not set)",
-      "medium": "(not set)",
-      "sessions": 1,
-      "users": 1,
-      "bounce_rate": 1.0,
-      "pages_per_session": 0.0,
-      "avg_session_duration": 0.0,
       "form_submits": 0
     },
     {

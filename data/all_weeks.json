@@ -5071,6 +5071,138 @@
           "form_submits": 0
         }
       ]
+    },
+    {
+      "week": [
+        "2026-12-14",
+        "2026-12-20"
+      ],
+      "sources": {
+        "google_ads": "CID 2821990435",
+        "ga4": "properties/353999593",
+        "yandex_direct": "нет доступа",
+        "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
+        "usd_rub": {
+          "rate": 83.4458,
+          "date": "2026-12-19",
+          "source": "CBR"
+        }
+      },
+      "platforms": [
+        {
+          "name": "Google Ads",
+          "campaigns": [],
+          "total": {
+            "campaign": "Итого",
+            "type": "TOTAL",
+            "impressions": 0,
+            "clicks": 0,
+            "cost_usd": 0,
+            "cost_rub": 0,
+            "ctr_pct": null,
+            "cpc_usd": null,
+            "cpc_rub": null,
+            "sessions": 0,
+            "users": 0,
+            "bounce_rate": null,
+            "pages_per_session": null,
+            "avg_session_duration": null,
+            "form_submits": 0,
+            "cost_per_form_usd": null,
+            "crm_leads_total": 0,
+            "cost_per_crm_lead_usd": null,
+            "crm_leads_converted": 0,
+            "cost_per_converted_lead_usd": null
+          }
+        },
+        {
+          "name": "Яндекс Директ",
+          "campaigns": [],
+          "total": {
+            "campaign": "Итого",
+            "type": "TOTAL",
+            "note": "GA4 не видит трафика с yandex/cpc за неделю; вероятно кампании остановлены или не помечены utm.",
+            "sessions": null,
+            "users": null,
+            "bounce_rate": null,
+            "pages_per_session": null,
+            "avg_session_duration": null,
+            "form_submits": 0
+          }
+        }
+      ],
+      "ga4_by_source": [
+        {
+          "source": "(direct)",
+          "medium": "(none)",
+          "sessions": 45,
+          "users": 24,
+          "bounce_rate": 0.26666666666666666,
+          "pages_per_session": 4.5777777777777775,
+          "avg_session_duration": 425.40008079999996,
+          "form_submits": 0
+        },
+        {
+          "source": "24.imediasolutions.ru",
+          "medium": "referral",
+          "sessions": 18,
+          "users": 1,
+          "bounce_rate": 0.7222222222222222,
+          "pages_per_session": 1.0,
+          "avg_session_duration": 116.64778088888887,
+          "form_submits": 0
+        },
+        {
+          "source": "ads.google.com",
+          "medium": "referral",
+          "sessions": 17,
+          "users": 1,
+          "bounce_rate": 0.058823529411764705,
+          "pages_per_session": 6.0588235294117645,
+          "avg_session_duration": 1151.1437432941177,
+          "form_submits": 0
+        },
+        {
+          "source": "google",
+          "medium": "organic",
+          "sessions": 3,
+          "users": 2,
+          "bounce_rate": 0.0,
+          "pages_per_session": 15.333333333333334,
+          "avg_session_duration": 652.50377,
+          "form_submits": 0
+        },
+        {
+          "source": "chatgpt.com",
+          "medium": "ai-assistant",
+          "sessions": 2,
+          "users": 1,
+          "bounce_rate": 0.0,
+          "pages_per_session": 2.5,
+          "avg_session_duration": 66.7342195,
+          "form_submits": 0
+        },
+        {
+          "source": "google",
+          "medium": "studio",
+          "sessions": 2,
+          "users": 1,
+          "bounce_rate": 0.5,
+          "pages_per_session": 0.5,
+          "avg_session_duration": 16.8864605,
+          "form_submits": 0
+        },
+        {
+          "source": "web.telegram.org",
+          "medium": "referral",
+          "sessions": 1,
+          "users": 1,
+          "bounce_rate": 0.0,
+          "pages_per_session": 9.0,
+          "avg_session_duration": 2229.620908,
+          "form_submits": 0
+        }
+      ]
     }
   ],
   "months": [
@@ -7047,7 +7179,7 @@
       "month": "2026-12",
       "period": [
         "2026-12-01",
-        "2026-12-19"
+        "2026-12-20"
       ],
       "partial": true,
       "sources": {
@@ -7108,11 +7240,11 @@
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 72,
-          "users": 32,
-          "bounce_rate": 0.2361111111111111,
-          "pages_per_session": 4.513888888888889,
-          "avg_session_duration": 431.6397048888889,
+          "sessions": 74,
+          "users": 34,
+          "bounce_rate": 0.24324324324324326,
+          "pages_per_session": 4.418918918918919,
+          "avg_session_duration": 420.0505512567567,
           "form_submits": 0
         },
         {
@@ -7196,16 +7328,6 @@
           "form_submits": 0
         },
         {
-          "source": "(not set)",
-          "medium": "(not set)",
-          "sessions": 1,
-          "users": 1,
-          "bounce_rate": 1.0,
-          "pages_per_session": 0.0,
-          "avg_session_duration": 0.0,
-          "form_submits": 0
-        },
-        {
           "source": "awwwards.com",
           "medium": "referral",
           "sessions": 1,
@@ -7268,5 +7390,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-20T10:32:08.228360"
+  "generated_at": "2026-12-21T10:33:53.788657"
 }
