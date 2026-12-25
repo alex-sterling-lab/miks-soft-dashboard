@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": [
     "2026-12-01",
-    "2026-12-23"
+    "2026-12-24"
   ],
   "partial": true,
   "sources": {
@@ -11,8 +11,8 @@
     "yandex_direct": "нет доступа",
     "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
     "usd_rub": {
-      "rate": 82.7624,
-      "date": "2026-12-23",
+      "rate": 82.3316,
+      "date": "2026-12-24",
       "source": "CBR"
     }
   },
@@ -63,11 +63,11 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 92,
-      "users": 38,
-      "bounce_rate": 0.2391304347826087,
-      "pages_per_session": 3.989130434782609,
-      "avg_session_duration": 434.5776814347826,
+      "sessions": 94,
+      "users": 39,
+      "bounce_rate": 0.23404255319148937,
+      "pages_per_session": 3.9468085106382977,
+      "avg_session_duration": 426.6586421382979,
       "form_submits": 0
     },
     {
@@ -91,6 +91,16 @@
       "form_submits": 0
     },
     {
+      "source": "google",
+      "medium": "organic",
+      "sessions": 5,
+      "users": 4,
+      "bounce_rate": 0.0,
+      "pages_per_session": 10.4,
+      "avg_session_duration": 463.6333541999999,
+      "form_submits": 0
+    },
+    {
       "source": "imedia24.atlassian.net",
       "medium": "referral",
       "sessions": 5,
@@ -108,16 +118,6 @@
       "bounce_rate": 0.0,
       "pages_per_session": 1.75,
       "avg_session_duration": 61.39482925,
-      "form_submits": 0
-    },
-    {
-      "source": "google",
-      "medium": "organic",
-      "sessions": 4,
-      "users": 3,
-      "bounce_rate": 0.0,
-      "pages_per_session": 12.75,
-      "avg_session_duration": 564.44387375,
       "form_submits": 0
     },
     {
