@@ -7179,7 +7179,7 @@
       "month": "2026-12",
       "period": [
         "2026-12-01",
-        "2026-12-24"
+        "2026-12-25"
       ],
       "partial": true,
       "sources": {
@@ -7188,8 +7188,8 @@
         "yandex_direct": "нет доступа",
         "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
         "usd_rub": {
-          "rate": 82.3316,
-          "date": "2026-12-24",
+          "rate": 82.0458,
+          "date": "2026-12-25",
           "source": "CBR"
         }
       },
@@ -7274,7 +7274,7 @@
           "users": 4,
           "bounce_rate": 0.0,
           "pages_per_session": 10.4,
-          "avg_session_duration": 463.6333541999999,
+          "avg_session_duration": 463.63335420000004,
           "form_submits": 0
         },
         {
@@ -7400,5 +7400,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-25T10:31:44.607192"
+  "generated_at": "2026-12-26T10:35:31.135139"
 }
