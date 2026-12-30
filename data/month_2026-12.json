@@ -2,7 +2,7 @@
   "month": "2026-12",
   "period": [
     "2026-12-01",
-    "2026-12-28"
+    "2026-12-29"
   ],
   "partial": true,
   "sources": {
@@ -11,8 +11,8 @@
     "yandex_direct": "нет доступа",
     "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
     "usd_rub": {
-      "rate": 82.3316,
-      "date": "2026-12-24",
+      "rate": 81.9726,
+      "date": "2026-12-29",
       "source": "CBR"
     }
   },
@@ -63,21 +63,21 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 99,
-      "users": 39,
-      "bounce_rate": 0.23232323232323232,
-      "pages_per_session": 3.9494949494949494,
-      "avg_session_duration": 411.95999922222217,
+      "sessions": 106,
+      "users": 40,
+      "bounce_rate": 0.2169811320754717,
+      "pages_per_session": 4.084905660377358,
+      "avg_session_duration": 425.3699570094339,
       "form_submits": 0
     },
     {
       "source": "ads.google.com",
       "medium": "referral",
-      "sessions": 48,
+      "sessions": 51,
       "users": 1,
-      "bounce_rate": 0.10416666666666667,
-      "pages_per_session": 5.75,
-      "avg_session_duration": 867.0175308541667,
+      "bounce_rate": 0.09803921568627451,
+      "pages_per_session": 5.764705882352941,
+      "avg_session_duration": 850.3462369803922,
       "form_submits": 0
     },
     {
@@ -93,21 +93,21 @@
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 5,
-      "users": 4,
-      "bounce_rate": 0.0,
-      "pages_per_session": 10.4,
-      "avg_session_duration": 463.63335420000004,
+      "sessions": 7,
+      "users": 5,
+      "bounce_rate": 0.14285714285714285,
+      "pages_per_session": 8.428571428571429,
+      "avg_session_duration": 340.07761142857146,
       "form_submits": 0
     },
     {
       "source": "imedia24.atlassian.net",
       "medium": "referral",
-      "sessions": 5,
+      "sessions": 6,
       "users": 1,
       "bounce_rate": 0.0,
-      "pages_per_session": 4.4,
-      "avg_session_duration": 85.9881086,
+      "pages_per_session": 3.8333333333333335,
+      "avg_session_duration": 91.37860266666667,
       "form_submits": 0
     },
     {
@@ -123,11 +123,11 @@
     {
       "source": "google",
       "medium": "(not set)",
-      "sessions": 3,
-      "users": 3,
-      "bounce_rate": 0.3333333333333333,
+      "sessions": 4,
+      "users": 4,
+      "bounce_rate": 0.5,
       "pages_per_session": 1.0,
-      "avg_session_duration": 332.6643646666667,
+      "avg_session_duration": 249.60897375000002,
       "form_submits": 0
     },
     {
@@ -168,16 +168,6 @@
       "bounce_rate": 0.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 59.358173,
-      "form_submits": 0
-    },
-    {
-      "source": "google",
-      "medium": "",
-      "sessions": 1,
-      "users": 1,
-      "bounce_rate": 1.0,
-      "pages_per_session": 1.0,
-      "avg_session_duration": 0.442801,
       "form_submits": 0
     },
     {
