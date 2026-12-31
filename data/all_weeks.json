@@ -7311,7 +7311,7 @@
       "month": "2026-12",
       "period": [
         "2026-12-01",
-        "2026-12-29"
+        "2026-12-30"
       ],
       "partial": true,
       "sources": {
@@ -7320,8 +7320,8 @@
         "yandex_direct": "нет доступа",
         "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
         "usd_rub": {
-          "rate": 81.9726,
-          "date": "2026-12-29",
+          "rate": 82.0458,
+          "date": "2026-12-25",
           "source": "CBR"
         }
       },
@@ -7339,11 +7339,11 @@
             "ctr_pct": null,
             "cpc_usd": null,
             "cpc_rub": null,
-            "sessions": 0,
-            "users": 0,
-            "bounce_rate": null,
-            "pages_per_session": null,
-            "avg_session_duration": null,
+            "sessions": 1,
+            "users": 1,
+            "bounce_rate": 1.0,
+            "pages_per_session": 1.0,
+            "avg_session_duration": 5.808135,
             "form_submits": 0,
             "cost_per_form_usd": null,
             "crm_leads_total": 0,
@@ -7372,11 +7372,11 @@
         {
           "source": "(direct)",
           "medium": "(none)",
-          "sessions": 106,
+          "sessions": 108,
           "users": 40,
-          "bounce_rate": 0.2169811320754717,
-          "pages_per_session": 4.084905660377358,
-          "avg_session_duration": 425.3699570094339,
+          "bounce_rate": 0.2222222222222222,
+          "pages_per_session": 4.101851851851852,
+          "avg_session_duration": 423.6387602222222,
           "form_submits": 0
         },
         {
@@ -7400,23 +7400,23 @@
           "form_submits": 0
         },
         {
+          "source": "imedia24.atlassian.net",
+          "medium": "referral",
+          "sessions": 9,
+          "users": 2,
+          "bounce_rate": 0.1111111111111111,
+          "pages_per_session": 3.2222222222222223,
+          "avg_session_duration": 95.29201322222222,
+          "form_submits": 0
+        },
+        {
           "source": "google",
           "medium": "organic",
           "sessions": 7,
           "users": 5,
           "bounce_rate": 0.14285714285714285,
           "pages_per_session": 8.428571428571429,
-          "avg_session_duration": 340.07761142857146,
-          "form_submits": 0
-        },
-        {
-          "source": "imedia24.atlassian.net",
-          "medium": "referral",
-          "sessions": 6,
-          "users": 1,
-          "bounce_rate": 0.0,
-          "pages_per_session": 3.8333333333333335,
-          "avg_session_duration": 91.37860266666667,
+          "avg_session_duration": 340.0776114285714,
           "form_submits": 0
         },
         {
@@ -7480,6 +7480,16 @@
           "form_submits": 0
         },
         {
+          "source": "google",
+          "medium": "cpc",
+          "sessions": 1,
+          "users": 1,
+          "bounce_rate": 1.0,
+          "pages_per_session": 1.0,
+          "avg_session_duration": 5.808135,
+          "form_submits": 0
+        },
+        {
           "source": "graphicmama.com",
           "medium": "referral",
           "sessions": 1,
@@ -7532,5 +7542,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-30T11:19:18.373835"
+  "generated_at": "2026-12-31T10:36:17.767475"
 }
