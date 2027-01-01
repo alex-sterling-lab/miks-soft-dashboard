@@ -2,17 +2,17 @@
   "month": "2026-12",
   "period": [
     "2026-12-01",
-    "2026-12-30"
+    "2026-12-31"
   ],
-  "partial": true,
+  "partial": false,
   "sources": {
     "google_ads": "CID 2821990435",
     "ga4": "properties/353999593",
     "yandex_direct": "нет доступа",
     "crm_sheet": "gid=1092315723 (клиентский лист «Лиды»)",
     "usd_rub": {
-      "rate": 82.0458,
-      "date": "2026-12-25",
+      "rate": 83.0028,
+      "date": "2026-12-31",
       "source": "CBR"
     }
   },
@@ -63,21 +63,21 @@
     {
       "source": "(direct)",
       "medium": "(none)",
-      "sessions": 108,
-      "users": 40,
-      "bounce_rate": 0.2222222222222222,
-      "pages_per_session": 4.101851851851852,
-      "avg_session_duration": 423.6387602222222,
+      "sessions": 111,
+      "users": 41,
+      "bounce_rate": 0.23423423423423423,
+      "pages_per_session": 4.054054054054054,
+      "avg_session_duration": 413.06307565765763,
       "form_submits": 0
     },
     {
       "source": "ads.google.com",
       "medium": "referral",
-      "sessions": 51,
+      "sessions": 56,
       "users": 1,
-      "bounce_rate": 0.09803921568627451,
-      "pages_per_session": 5.764705882352941,
-      "avg_session_duration": 850.3462369803922,
+      "bounce_rate": 0.10714285714285714,
+      "pages_per_session": 5.553571428571429,
+      "avg_session_duration": 798.1825213214287,
       "form_submits": 0
     },
     {
@@ -93,31 +93,31 @@
     {
       "source": "imedia24.atlassian.net",
       "medium": "referral",
-      "sessions": 9,
+      "sessions": 15,
       "users": 2,
-      "bounce_rate": 0.1111111111111111,
-      "pages_per_session": 3.2222222222222223,
-      "avg_session_duration": 95.29201322222222,
+      "bounce_rate": 0.13333333333333333,
+      "pages_per_session": 4.2,
+      "avg_session_duration": 314.1517744,
       "form_submits": 0
     },
     {
       "source": "google",
       "medium": "organic",
-      "sessions": 7,
-      "users": 5,
-      "bounce_rate": 0.14285714285714285,
-      "pages_per_session": 8.428571428571429,
-      "avg_session_duration": 340.0776114285714,
+      "sessions": 8,
+      "users": 6,
+      "bounce_rate": 0.125,
+      "pages_per_session": 7.5,
+      "avg_session_duration": 448.46613425,
       "form_submits": 0
     },
     {
       "source": "chatgpt.com",
       "medium": "ai-assistant",
-      "sessions": 4,
+      "sessions": 7,
       "users": 2,
       "bounce_rate": 0.0,
-      "pages_per_session": 1.75,
-      "avg_session_duration": 61.39482925,
+      "pages_per_session": 3.5714285714285716,
+      "avg_session_duration": 107.04270914285715,
       "form_submits": 0
     },
     {
@@ -168,6 +168,16 @@
       "bounce_rate": 0.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 59.358173,
+      "form_submits": 0
+    },
+    {
+      "source": "chatgpt.com",
+      "medium": "(none)",
+      "sessions": 1,
+      "users": 1,
+      "bounce_rate": 0.0,
+      "pages_per_session": 3.0,
+      "avg_session_duration": 1295.36977,
       "form_submits": 0
     },
     {
