@@ -77,7 +77,7 @@
       "users": 1,
       "bounce_rate": 0.10714285714285714,
       "pages_per_session": 5.553571428571429,
-      "avg_session_duration": 798.1825213214287,
+      "avg_session_duration": 798.1825213214286,
       "form_submits": 0
     },
     {
@@ -116,8 +116,8 @@
       "sessions": 7,
       "users": 2,
       "bounce_rate": 0.0,
-      "pages_per_session": 3.5714285714285716,
-      "avg_session_duration": 107.04270914285715,
+      "pages_per_session": 4.0,
+      "avg_session_duration": 292.09553342857146,
       "form_submits": 0
     },
     {
@@ -168,16 +168,6 @@
       "bounce_rate": 0.0,
       "pages_per_session": 1.0,
       "avg_session_duration": 59.358173,
-      "form_submits": 0
-    },
-    {
-      "source": "chatgpt.com",
-      "medium": "(none)",
-      "sessions": 1,
-      "users": 1,
-      "bounce_rate": 0.0,
-      "pages_per_session": 3.0,
-      "avg_session_duration": 1295.36977,
       "form_submits": 0
     },
     {
